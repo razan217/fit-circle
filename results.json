@@ -1,0 +1,405 @@
+[
+  {
+    "message": "بدي احجز ملعب بادل بكرا الساعة 7 المسا بالمزة، نحنا 4",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "padel",
+      "area": "mezzeh",
+      "date": "2026-11-27",
+      "start_time": "19:00",
+      "time_window": null,
+      "duration_minutes": null,
+      "players": 4,
+      "language": "ar"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "confirmed",
+    "booking": {
+      "venue_id": "v1",
+      "venue_en": "Mezzeh Padel Club",
+      "venue_ar": "نادي المزة للبادل",
+      "area": "mezzeh",
+      "date": "2026-11-27",
+      "start": "19:00",
+      "end": "20:00",
+      "exact": true,
+      "score": 0.0
+    },
+    "alternatives": [],
+    "reply": "تمام! ✅ ثبتنالك بادل بكرا الساعة 7:00 المسا في نادي المزة للبادل (المزة) لمدة ساعة، 4 لاعبين. بنستناكم!",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "Any football pitch free Friday evening near Malki for 10 people?",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "football",
+      "area": "malki",
+      "date": "2026-11-27",
+      "start_time": null,
+      "time_window": "evening",
+      "duration_minutes": null,
+      "players": 10,
+      "language": "en"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "confirmed",
+    "booking": {
+      "venue_id": "v3",
+      "venue_en": "Malki Sports Hub",
+      "venue_ar": "مجمع المالكي الرياضي",
+      "area": "malki",
+      "date": "2026-11-27",
+      "start": "17:00",
+      "end": "18:00",
+      "exact": true,
+      "score": 2.0
+    },
+    "alternatives": [],
+    "reply": "Great, you're booked! ✅ Football tomorrow at 5:00 PM, Malki Sports Hub (Malki), 1 hour, 10 players. See you there!",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "في شي ملعب فاضي اليوم؟",
+    "today": "2026-11-26",
+    "request": {
+      "sport": null,
+      "area": null,
+      "date": "2026-11-26",
+      "start_time": null,
+      "time_window": null,
+      "duration_minutes": null,
+      "players": null,
+      "language": "ar"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "needs_sport",
+    "booking": null,
+    "alternatives": [],
+    "reply": "أكيد! أي رياضة بدك: بادل، كرة قدم، كرة سلة ولا تنس؟",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "I want to book a tennis court on Saturday at 5pm for 2 hours, 2 of us",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "tennis",
+      "area": null,
+      "date": "2026-11-28",
+      "start_time": "17:00",
+      "time_window": null,
+      "duration_minutes": 120,
+      "players": 2,
+      "language": "en"
+    },
+    "assumptions": [],
+    "status": "alternatives",
+    "booking": null,
+    "alternatives": [
+      {
+        "venue_id": "v5",
+        "venue_en": "Kafr Sousa Courts",
+        "venue_ar": "ملاعب كفرسوسة",
+        "area": "kafr_sousa",
+        "date": "2026-11-28",
+        "start": "15:00",
+        "end": "17:00",
+        "exact": false,
+        "score": 2.0
+      },
+      {
+        "venue_id": "v6",
+        "venue_en": "Dummar Sports City",
+        "venue_ar": "مدينة دمر الرياضية",
+        "area": "dummar",
+        "date": "2026-11-29",
+        "start": "17:00",
+        "end": "19:00",
+        "exact": false,
+        "score": 2.5
+      },
+      {
+        "venue_id": "v5",
+        "venue_en": "Kafr Sousa Courts",
+        "venue_ar": "ملاعب كفرسوسة",
+        "area": "kafr_sousa",
+        "date": "2026-11-27",
+        "start": "16:00",
+        "end": "18:00",
+        "exact": false,
+        "score": 3.5
+      }
+    ],
+    "reply": "Sorry, I couldn't find a free tennis slot Sat 28/11 at 5:00 PM. Closest options:\n1) Kafr Sousa Courts (Kafr Sousa) – Sat 28/11 at 3:00 PM\n2) Dummar Sports City (Dummar) – Sun 29/11 at 5:00 PM\n3) Kafr Sousa Courts (Kafr Sousa) – tomorrow at 4:00 PM\nTell me which one works and I'll book it 👌",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "بدي ملعب كرة قدم بعد بكرا الساعة 9 بالليل بكفرسوسة، 12 لاعب",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "football",
+      "area": "kafr_sousa",
+      "date": "2026-11-28",
+      "start_time": "21:00",
+      "time_window": null,
+      "duration_minutes": null,
+      "players": 12,
+      "language": "ar"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "alternatives",
+    "booking": null,
+    "alternatives": [
+      {
+        "venue_id": "v2",
+        "venue_en": "Mezzeh Green Pitch",
+        "venue_ar": "ملعب المزة الأخضر",
+        "area": "mezzeh",
+        "date": "2026-11-28",
+        "start": "21:00",
+        "end": "22:00",
+        "exact": false,
+        "score": 2.18
+      },
+      {
+        "venue_id": "v4",
+        "venue_en": "Abu Rummaneh Arena",
+        "venue_ar": "أرينا أبو رمانة",
+        "area": "abu_rummaneh",
+        "date": "2026-11-28",
+        "start": "22:00",
+        "end": "23:00",
+        "exact": false,
+        "score": 2.87
+      },
+      {
+        "venue_id": "v3",
+        "venue_en": "Malki Sports Hub",
+        "venue_ar": "مجمع المالكي الرياضي",
+        "area": "malki",
+        "date": "2026-11-27",
+        "start": "21:00",
+        "end": "22:00",
+        "exact": false,
+        "score": 4.15
+      }
+    ],
+    "reply": "للأسف ما لقيت كرة قدم فاضي السبت 28/11 الساعة 9:00 بالليل في كفرسوسة. هدول أقرب خيارات:\n1) ملعب المزة الأخضر (المزة) – السبت 28/11 9:00 بالليل\n2) أرينا أبو رمانة (أبو رمانة) – السبت 28/11 10:00 بالليل\n3) مجمع المالكي الرياضي (المالكي) – بكرا 9:00 بالليل\nقلّي أي واحد بناسبك وبثبتلك ياه 👌",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "بدي book ملعب بادل بكرا at 8 بالمالكي",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "padel",
+      "area": "malki",
+      "date": "2026-11-27",
+      "start_time": "20:00",
+      "time_window": null,
+      "duration_minutes": null,
+      "players": null,
+      "language": "mixed"
+    },
+    "assumptions": [
+      "time had no am/pm; assumed 20:00",
+      "no duration given; assumed 60 min"
+    ],
+    "status": "alternatives",
+    "booking": null,
+    "alternatives": [
+      {
+        "venue_id": "v4",
+        "venue_en": "Abu Rummaneh Arena",
+        "venue_ar": "أرينا أبو رمانة",
+        "area": "abu_rummaneh",
+        "date": "2026-11-27",
+        "start": "19:00",
+        "end": "20:00",
+        "exact": false,
+        "score": 1.3
+      },
+      {
+        "venue_id": "v1",
+        "venue_en": "Mezzeh Padel Club",
+        "venue_ar": "نادي المزة للبادل",
+        "area": "mezzeh",
+        "date": "2026-11-27",
+        "start": "20:00",
+        "end": "21:00",
+        "exact": false,
+        "score": 2.31
+      },
+      {
+        "venue_id": "v5",
+        "venue_en": "Kafr Sousa Courts",
+        "venue_ar": "ملاعب كفرسوسة",
+        "area": "kafr_sousa",
+        "date": "2026-11-27",
+        "start": "21:00",
+        "end": "22:00",
+        "exact": false,
+        "score": 2.65
+      }
+    ],
+    "reply": "للأسف ما لقيت padel فاضي بكرا الساعة 8:00 المسا في Malki. هدول أقرب خيارات:\n1) Abu Rummaneh Arena (Abu Rummaneh) – بكرا 7:00 المسا\n2) Mezzeh Padel Club (Mezzeh) – بكرا 8:00 المسا\n3) Kafr Sousa Courts (Kafr Sousa) – بكرا 9:00 بالليل\nقلّي أي واحد بناسبك وبثبتلك ياه 👌",
+    "notes": {
+      "time_assumed": true
+    }
+  },
+  {
+    "message": "Can I get a basketball court tonight?",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "basketball",
+      "area": null,
+      "date": "2026-11-26",
+      "start_time": null,
+      "time_window": "night",
+      "duration_minutes": null,
+      "players": null,
+      "language": "en"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "confirmed",
+    "booking": {
+      "venue_id": "v3",
+      "venue_en": "Malki Sports Hub",
+      "venue_ar": "مجمع المالكي الرياضي",
+      "area": "malki",
+      "date": "2026-11-26",
+      "start": "21:00",
+      "end": "22:00",
+      "exact": true,
+      "score": 0.0
+    },
+    "alternatives": [],
+    "reply": "Great, you're booked! ✅ Basketball today at 9:00 PM, Malki Sports Hub (Malki), 1 hour. See you there!",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "بدي احجز بادل",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "padel",
+      "area": null,
+      "date": null,
+      "start_time": null,
+      "time_window": null,
+      "duration_minutes": null,
+      "players": null,
+      "language": "ar"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "needs_date",
+    "booking": null,
+    "alternatives": [],
+    "reply": "تمام، لأي يوم بدك الحجز؟",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "football pitch Sunday 7am for 90 minutes, 8 players, Dummar",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "football",
+      "area": "dummar",
+      "date": "2026-11-29",
+      "start_time": "07:00",
+      "time_window": null,
+      "duration_minutes": 90,
+      "players": 8,
+      "language": "en"
+    },
+    "assumptions": [],
+    "status": "alternatives",
+    "booking": null,
+    "alternatives": [
+      {
+        "venue_id": "v6",
+        "venue_en": "Dummar Sports City",
+        "venue_ar": "مدينة دمر الرياضية",
+        "area": "dummar",
+        "date": "2026-11-29",
+        "start": "09:00",
+        "end": "10:30",
+        "exact": false,
+        "score": 2.0
+      },
+      {
+        "venue_id": "v6",
+        "venue_en": "Dummar Sports City",
+        "venue_ar": "مدينة دمر الرياضية",
+        "area": "dummar",
+        "date": "2026-11-30",
+        "start": "11:00",
+        "end": "12:30",
+        "exact": false,
+        "score": 6.5
+      },
+      {
+        "venue_id": "v4",
+        "venue_en": "Abu Rummaneh Arena",
+        "venue_ar": "أرينا أبو رمانة",
+        "area": "abu_rummaneh",
+        "date": "2026-11-29",
+        "start": "11:00",
+        "end": "12:30",
+        "exact": false,
+        "score": 7.5
+      }
+    ],
+    "reply": "Sorry, I couldn't find a free football slot Sun 29/11 at 7:00 AM near Dummar. Closest options:\n1) Dummar Sports City (Dummar) – Sun 29/11 at 9:00 AM\n2) Dummar Sports City (Dummar) – Mon 30/11 at 11:00 AM\n3) Abu Rummaneh Arena (Abu Rummaneh) – Sun 29/11 at 11:00 AM\nTell me which one works and I'll book it 👌",
+    "notes": {
+      "time_assumed": false
+    }
+  },
+  {
+    "message": "Football pitch tomorrow 6pm for 30 people",
+    "today": "2026-11-26",
+    "request": {
+      "sport": "football",
+      "area": null,
+      "date": "2026-11-27",
+      "start_time": "18:00",
+      "time_window": null,
+      "duration_minutes": null,
+      "players": 30,
+      "language": "en"
+    },
+    "assumptions": [
+      "no duration given; assumed 60 min"
+    ],
+    "status": "too_many",
+    "booking": null,
+    "alternatives": [],
+    "reply": "None of our football venues fits that many players; the largest takes 14. Want options for fewer players?",
+    "notes": {
+      "time_assumed": false
+    }
+  }
+]
